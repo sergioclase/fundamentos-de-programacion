@@ -1,0 +1,10 @@
+package Ejemplos.Tema8;
+
+public class ejemplo3 {
+     public static void main(String[] args) {
+        for (int i = 0; i <= 20; i += 5) {
+            System.out.println(i);
+        }
+    }
+    
+}
